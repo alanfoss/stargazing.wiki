@@ -79,8 +79,10 @@ case $1 in
         ;;
 esac
 ```
-IMAGE
-> Skychart for Linux Version 4.2.1 on Fedora workstation
+
+![](https://github.com/alanfoss/stargazing/raw/main/starchart_in_red.webp)
+
+_Skychart for Linux Version 4.2.1 on Fedora workstation_
 
 A lot of astronomy programs include a "night-mode" function, but not all do. Also, this script provides a way to affect the entire screen, not just a specific application. This allows you to use your Linux system out in the field at night for other things than just stargazing—such as checking email or reading Opensource.com—without ruining your night vision.
 
