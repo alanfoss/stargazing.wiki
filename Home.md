@@ -87,8 +87,5 @@ A lot of astronomy programs include a "night-mode" function, but not all do. Als
 
 Whether you are an astronomer or just an amateur stargazer, you can spend all night admiring the heavens using Linux and open source!
 
-This work is licensed under a Creative Commons Attribution-Share Alike 4.0 International License.
-
-
-
+> This work is licensed under a Creative Commons Attribution-Share Alike 4.0 International License.
 > Originally published at [Opensource.com](https://opensource.com/article/20/4/linux-astronomy) April 12, 2020
