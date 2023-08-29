@@ -87,6 +87,3 @@ _Skychart for Linux Version 4.2.1 on Fedora workstation_
 A lot of astronomy programs include a "night-mode" function, but not all do. Also, this script provides a way to affect the entire screen, not just a specific application. This allows you to use your Linux system out in the field at night for other things than just stargazing—such as checking email or reading Opensource.com—without ruining your night vision.
 
 Whether you are an astronomer or just an amateur stargazer, you can spend all night admiring the heavens using Linux and open source!
-
-> This work is licensed under a Creative Commons Attribution-Share Alike 4.0 International License.
-> Originally published at [Opensource.com](https://opensource.com/article/20/4/linux-astronomy) April 12, 2020
