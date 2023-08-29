@@ -1,5 +1,3 @@
-# Use this helpful Bash script when stargazing
-
 ## Keep your eyes on the stars by putting your Linux machine in night vision mode with xcalib.
 
 
